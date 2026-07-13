@@ -1,5 +1,5 @@
 function makeArray(firstArray, secondArray, maxLength) {
-  const combinedArray = [...firstArray, ...secondArray];
+  const combinedArray = firstArray.concat(secondArray);
   return combinedArray.slice(0, maxLength);
 
 }

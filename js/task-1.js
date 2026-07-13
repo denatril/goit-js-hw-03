@@ -1,6 +1,7 @@
 function slugify(title) {
   const lowerCaseTitle = title.trim().toLowerCase();
-  const slug = lowerCaseTitle.replaceAll(" ", "-");
+  const slug = lowerCaseTitle.split(" ").join("-");
+
   
 
   return slug;
